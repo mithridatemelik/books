@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Djamshed Melikov — Books, End-to-End Roadmaps & Verified Notebooks</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0B0F17; color: #F1F5F9; font-family: -apple-system, "SF Pro Display", "Inter", sans-serif; line-height: 1.55; padding: 36px 20px 72px; }
+  .wrap { max-width: 1140px; margin: 0 auto; }
+  .top { border-bottom: 1px solid #1E293B; padding-bottom: 22px; }
+  .kicker { font-family: ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.14em; color: #F5C451; text-transform: uppercase; font-weight: 700; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 36px; margin-top: 8px; }
+  .sub { color: #94A3B8; font-size: 15px; margin-top: 8px; max-width: 820px; }
+  .rumi { background: linear-gradient(135deg, #131B2E, #101624); border: 1px solid #2A344B; border-left: 4px solid #F5C451; border-radius: 14px; padding: 20px 24px; margin: 22px 0 26px; }
+  .rumi-tj { font-family: Georgia, serif; font-size: 18px; color: #FEF3C7; font-weight: 700; }
+  .rumi-lat { font-family: Georgia, serif; font-size: 14.5px; color: #94A3B8; font-style: italic; margin-top: 4px; }
+  .rumi-en { font-size: 14.5px; color: #E2E8F0; margin-top: 6px; }
+  .note { background: rgba(37,99,235,0.10); border: 1px solid rgba(59,130,246,0.32); border-radius: 10px; padding: 12px 16px; font-size: 13px; color: #CBD5E1; margin-bottom: 24px; }
+  .sec-h { font-size: 20px; font-weight: 800; margin: 26px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; }
+  .card { background: #111827; border: 1px solid #1F2937; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+  .badge { font-family: ui-monospace, Menlo, monospace; font-size: 11px; color: #38BDF8; font-weight: 700; text-transform: uppercase; }
+  .card h2 { font-size: 19px; font-weight: 800; }
+  .card p { font-size: 13.5px; color: #94A3B8; }
+  .chs { font-size: 12px; color: #CBD5E1; background: #0B101A; border: 1px solid #1E293B; border-radius: 8px; padding: 10px 12px; line-height: 1.5; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
+  .a { padding: 7px 12px; border-radius: 8px; font-size: 12px; font-weight: 700; text-decoration: none; border: 1px solid #334155; background: #1E293B; color: #F8FAFC; }
+  .a:hover { background: #334155; }
+  .a.gold { background: #B45309; border-color: #D97706; }
+  .a.blue { background: #1D4ED8; border-color: #2563EB; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid #1E293B; font-size: 12.5px; color: #64748B; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="kicker">Djamshed Melikov · Public Library &amp; Verified Notebooks</div>
+    <h1>First-Principles Books &amp; Safe Systems</h1>
+    <p class="sub">Curated 32–64 page complete Chapter-1 previews across all three public books—each opening with Jalal ad-Din Rumi &amp; international thinkers, a complete chapter-by-chapter roadmap so readers understand the full end-to-end scope, and real manuscript pages with original charts—paired with 7 independently executed Python notebooks and plain-English mathematical proofs. More deep-dive chapters and full-book expansions are coming as reader interest grows.</p>
+  </div>
+
+  <div class="rumi">
+    <div class="rumi-tj">Beshnav az ney chon hekayat mikonad, Az jodayi-ha shekayat mikonad.</div>
+    <div class="rumi-en">“Listen to the reed, how it tells a tale, complaining of separations.” — <b>Jalal ad-Din Rumi</b> &nbsp;·&nbsp; <i>Pauca sed matura (“Few, but ripe.”)</i> — <b>Carl Friedrich Gauss</b></div>
+    <div class="rumi-lat"><b>Meaning:</b> Surface noise obscures real structure; every preview and notebook below strips away black boxes until the underlying mechanism is transparent and verifiable.</div>
+  </div>
+
+  <div class="links"    style="margin-bottom: 16px;">
+    <a class="a gold" href="https://github.com/mithridatemelik/books/blob/main/books/00_Complete_Books_Overview_EN.pdf" target="_blank">Complete 3-Book End-to-End Overview (5p PDF)</a>
+    <a class="a blue" href="https://github.com/mithridatemelik/books/tree/main/notebooks" target="_blank">All 7 Executed Jupyter Notebooks ↗</a>
+  </div>
+
+  <div class="note">
+    <b>Translation Parity Standard:</b> Any future non-English translations will be published only once they match the English manuscripts identically—including all translated charts, diagrams, and code outputs.
+  </div>
+
+  <div class="sec-h">Three Books — Complete End-to-End Roadmaps &amp; Full 32–64 Page Chapter-1 Previews</div>
+  <div class="grid">
+    <div class="card">
+      <div class="badge">BOOK 01 · 15 CHAPTERS · MARKET EXECUTION</div>
+      <h2>The Trade That Moves the Price</h2>
+      <p>From one 30-second order between two quotes to spectral filtering, Lyapunov survival barriers, edge rooflines, and a two-clock machine.</p>
+      <div class="chs"><b>End-to-End Arc:</b> Ch 1 Price of Haste → Ch 2 Marchenko–Pastur → Ch 6 Lyapunov Boundary → Ch 10 Optimal Transport → Ch 15 The Whole Machine.</div>
+      <div class="links">
+        <a class="a gold" href="https://github.com/mithridatemelik/books/blob/main/books/01_the_trade_that_moves_the_price/01_The_Trade_That_Moves_the_Price_Sample_EN_12pp.pdf" target="_blank">Full Chapter-1 PDF</a>
+        <a class="a blue" href="https://github.com/mithridatemelik/books/blob/main/notebooks/01_the_trade_that_moves_the_price_impact.ipynb" target="_blank">Run Notebook ↗</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="badge">BOOK 02 · 34-PAGE MONOGRAPH · ERGODICITY</div>
+      <h2>Growth Is Not the Average</h2>
+      <p>Why ensemble averages mislead real accounts, exact multiplicative variance drag (g ≈ μ − σ²/2), and geometric survival floors.</p>
+      <div class="chs"><b>End-to-End Arc:</b> Part 1 +10%/−10% Puzzle → Part 2 Ensemble vs. Single Path → Part 3 Variance Drag Proof → Part 5 Half-Kelly &amp; Survival Floors.</div>
+      <div class="links">
+        <a class="a gold" href="https://github.com/mithridatemelik/books/blob/main/books/02_growth_is_not_the_average/02_Growth_Is_Not_the_Average_Sample_EN_14pp.pdf" target="_blank">Full Chapter-1 PDF</a>
+        <a class="a blue" href="https://github.com/mithridatemelik/books/blob/main/notebooks/02_growth_is_not_the_average_ergodicity.ipynb" target="_blank">Run Notebook ↗</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="badge">BOOK 03 · 11 CHAPTERS · 100-PAGE WORKBOOK</div>
+      <h2>Visual Quant Trading</h2>
+      <p>Picture-to-proof quantitative geometry: risk ellipsoids, simplexes, causal leakage, Deflated Sharpe Ratio, and 100 worked problems.</p>
+      <div class="chs"><b>End-to-End Arc:</b> Ch 1 Topology → Ch 3 Risk Ellipsoids → Ch 5 Weight Simplex → Ch 7 Deflated Sharpe → Ch 9 Survival → Ch 11 MinTRL &amp; Audit Ledger.</div>
+      <div class="links">
+        <a class="a gold" href="https://github.com/mithridatemelik/books/blob/main/books/03_visual_quant_trading/03_Visual_Quant_Trading_Sample_EN_12pp.pdf" target="_blank">Full Chapter-1 PDF</a>
+        <a class="a blue" href="https://github.com/mithridatemelik/books/blob/main/notebooks/03_visual_quant_geometry_and_shrinkage.ipynb" target="_blank">Run Notebook ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-h">Enterprise AI &amp; Risk Reference Notebooks</div>
+  <div class="grid">
+    <div class="card">
+      <div class="badge">SYSTEM 06 · AI SECURITY</div>
+      <h2>Zero-Data-Egress AI Safety Firewall</h2>
+      <p>Pre-inference PII scrubber, deterministic policy wall (P₁ ∧ P₂ ∧ P₃), and tamper-evident SHA-256 audit ledger inside a private VPC.</p>
+      <div class="links">
+        <a class="a blue" href="https://github.com/mithridatemelik/books/blob/main/notebooks/06_zero_egress_ai_safety_firewall.ipynb" target="_blank">Run Notebook ↗</a>
+        <a class="a" href="https://github.com/mithridatemelik/books/blob/main/projects/01_Zero_Data_Egress_AI_Firewall_Chapter1_Overview_5pp.pdf" target="_blank">8p Full Ch.1 Proof PDF</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="badge">SYSTEM 07 · GPU INFRASTRUCTURE</div>
+      <h2>LLM Inference Serving Economics</h2>
+      <p>Paged KV-cache memory utilization, continuous batching, 5-stage deterministic safety gates, and p95 latency–cost Pareto frontier.</p>
+      <div class="links">
+        <a class="a blue" href="https://github.com/mithridatemelik/books/blob/main/notebooks/07_llm_inference_serving_economics.ipynb" target="_blank">Run Notebook ↗</a>
+        <a class="a" href="https://github.com/mithridatemelik/books/blob/main/projects/02_LLM_Inference_Serving_Economics_Chapter1_Overview_5pp.pdf" target="_blank">8p Full Ch.1 Proof PDF</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="badge">SYSTEM 08 · STRESS TESTING</div>
+      <h2>Market Crash Stress-Testing Study</h2>
+      <p>Strict causal walk-forward baselines when stock–bond correlations flip positive, powered by generic multi-regime sample data.</p>
+      <div class="links">
+        <a class="a blue" href="https://github.com/mithridatemelik/books/blob/main/notebooks/08_market_crash_stress_testing.ipynb" target="_blank">Run Notebook ↗</a>
+        <a class="a" href="https://github.com/mithridatemelik/books/blob/main/projects/03_Market_Crash_Stress_Testing_Chapter1_Overview_5pp.pdf" target="_blank">8p Full Ch.1 Proof PDF</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="badge">SYSTEM 09 · BIOMEDICAL KNOWLEDGE GRAPHS</div>
+      <h2>Unified Semantic Atlas for Computational Pathology</h2>
+      <p>Parquet-first whole-slide tiling, two-agent label curation, and deterministic cosine/schema validation gates with zero ungrounded commits.</p>
+      <div class="links">
+        <a class="a blue" href="https://github.com/mithridatemelik/books/blob/main/notebooks/09_semantic_pathology_graph_alignment.ipynb" target="_blank">Run Notebook ↗</a>
+        <a class="a" href="https://github.com/mithridatemelik/books/blob/main/projects/04_MIT_Semantic_Pathology_Atlas_Chapter1_Overview_5pp.pdf" target="_blank">8p Full Ch.1 Proof PDF</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span>Djamshed Melikov · github.com/mithridatemelik/books</span>
+    <span>All notebooks independently executed on generic open data · Private code protected</span>
+  </footer>
+</div>
+</body>
+</html>
