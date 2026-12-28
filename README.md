@@ -34,6 +34,7 @@ Every book and engineering monograph opens with a bespoke visual cover, a unique
 | **07** | **Enterprise LLM Inference Serving Economics** | [8p Full Ch.1 Proof PDF](./projects/02_LLM_Inference_Serving_Economics_Chapter1_Overview_5pp.pdf) | [`07_llm_inference_serving_economics.ipynb`](./notebooks/07_llm_inference_serving_economics.ipynb) |
 | **08** | **Market Crash Stress-Testing Study** | [8p Full Ch.1 Proof PDF](./projects/03_Market_Crash_Stress_Testing_Chapter1_Overview_5pp.pdf) | [`08_market_crash_stress_testing.ipynb`](./notebooks/08_market_crash_stress_testing.ipynb) |
 | **09** | **Unified Semantic Atlas for Computational Pathology** | [8p Full Ch.1 Proof PDF](./projects/04_MIT_Semantic_Pathology_Atlas_Chapter1_Overview_5pp.pdf) | [`09_semantic_pathology_graph_alignment.ipynb`](./notebooks/09_semantic_pathology_graph_alignment.ipynb) |
+| **10** | **Smallest Model First — 2026 Circos Astrolabe & Claude Code LP Router** | [Live Interactive Observatory](https://mithridatemelik.github.io/books/smallest-model-first/) · [1200×1200 Visual](./docs/smallest-model-first/social-card-1200x1200.png) | [`claude_code_lp_optimizer.py`](./projects/05_smallest_model_first/claude_code_lp_optimizer.py) · [`verify_2026_proof.py`](./projects/05_smallest_model_first/verify_2026_proof.py) |
 
 - **Public 2021–2023 ETF Sample Data:** [`sample_data/public_etf_2021_2023_spy_qqq_ief_gld.csv`](./sample_data/public_etf_2021_2023_spy_qqq_ief_gld.csv)
 

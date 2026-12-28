@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smallest Model First — Unified Circos Astrolabe Proof (2026)</title>
+<meta name="description" content="One hyper-dense concentric Circos astrolabe uniting December 2026 80x model pricing, ICLR 2026 self-conditioning collapse walls, MAKER 7-model chords, and 1,048,575 zero-error steps.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Smallest Model First — Unified Circos Astrolabe Proof (2026)">
+<meta property="og:description" content="One unified concentric visual: 80x Dec 2026 price rings, Circos model chords, ICLR 2026 one-shot collapse walls, and 1,048,575 checked steps from the golden core.">
+<meta property="og:url" content="https://mithridatemelik.github.io/books/smallest-model-first/">
+<meta property="og:image" content="https://mithridatemelik.github.io/books/smallest-model-first/social-card-1200x1200.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Smallest Model First — Unified Circos Astrolabe &amp; Claude Code LP Router (2026)">
+<meta name="twitter:description" content="One circle-inside-circle Circos astrolabe uniting 2026 models, 80x pricing, collapse curves, 1,048,575 checked steps, and Linear Programming routing for Claude Code.">
+<meta name="twitter:image" content="https://mithridatemelik.github.io/books/smallest-model-first/social-card-1200x1200.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --void: #050816;
+  --deep: #0A0E28;
+  --panel: #101538;
+  --gold: #E8BE54;
+  --cream: #F6ECD4;
+  --orbit: #9FA8E8;
+  --muted: #727CBE;
+  --ember: #EC8668;
+  --emerald: #44D7A8;
+  --cyan: #5CC8E8;
+  --rule: #232A5E;
+  --rule-hi: #39438E;
+  --font-display: "Noto Serif", Georgia, "Times New Roman", serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background:
+    radial-gradient(1400px 760px at 50% -8%, rgba(56, 72, 178, 0.28), transparent 68%),
+    radial-gradient(800px 500px at 50% 42%, rgba(232, 190, 84, 0.06), transparent 60%),
+    var(--void);
+  color: var(--cream);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--gold); text-underline-offset: 3px; }
+a:hover { color: #F9D77F; }
+:where(a, button, input, select, summary, [tabindex="0"]):focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+.skip-link {
+  position: absolute;
+  inset-block-start: 10px;
+  inset-inline-start: 10px;
+  z-index: 100;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--gold);
+  color: var(--void);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 16px 18px 54px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Single Razor Header */
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+.topbar h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.5rem, 2.7vw, 2.15rem);
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+}
+.topbar-meta {
+  font-family: var(--font-mono);
+  font-size: 0.77rem;
+  color: var(--orbit);
+}
+.topbar-meta b { color: var(--gold); font-weight: 600; }
+
+/* Unified Full-Stage Circos Astrolabe Observatory */
+.stage-card {
+  background: linear-gradient(180deg, rgba(16, 21, 58, 0.94), rgba(7, 10, 30, 0.98));
+  border: 1px solid var(--rule-hi);
+  border-radius: 20px;
+  padding: 12px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(246, 236, 212, 0.08);
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 740px;
+}
+.canvas-frame {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  background: radial-gradient(circle at 50% 50%, rgba(30, 40, 112, 0.36), rgba(5, 8, 22, 0.99) 74%);
+}
+#orrery {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  cursor: crosshair;
+}
+@media (max-width: 720px) {
+  #orrery { aspect-ratio: 1 / 1; }
+}
+.progress-bar { inline-size: 100%; block-size: 3px; background: rgba(159, 168, 232, 0.14); }
+.progress-fill { block-size: 100%; inline-size: 0%; background: linear-gradient(90deg, var(--ember), var(--gold), var(--emerald)); }
+
+/* Compact Single-Row Control Dock */
+.dock {
+  margin-block-start: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+}
+.dock-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.btn {
+  font: 500 0.78rem/1 var(--font-mono);
+  color: var(--orbit);
+  background: rgba(7, 10, 28, 0.92);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 8px 12px;
+  min-block-size: 36px;
+  cursor: pointer;
+  transition: border-color 0.14s ease, color 0.14s ease, background-color 0.14s ease;
+}
+.btn:hover { border-color: var(--gold); color: var(--cream); }
+.btn.active, .btn.gold { background: var(--gold); border-color: var(--gold); color: var(--void); font-weight: 600; }
+.btn.gold:hover { background: #F7D270; }
+
+.ctrl {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(7, 10, 28, 0.88);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 5px 11px;
+  min-block-size: 36px;
+  font-size: 0.78rem;
+  color: var(--orbit);
+}
+.ctrl output { font-family: var(--font-mono); color: var(--gold); font-weight: 600; font-variant-numeric: tabular-nums; min-inline-size: 7ch; }
+.ctrl select { font: 500 0.76rem/1 var(--font-mono); color: var(--cream); background: transparent; border: 0; cursor: pointer; }
+.ctrl select option { background: var(--deep); color: var(--cream); }
+.ctrl input[type="checkbox"] { inline-size: 16px; block-size: 16px; accent-color: var(--gold); cursor: pointer; }
+
+input[type="range"] {
+  --slider-track-size: 0.34rem;
+  --slider-thumb-size: 1rem;
+  --slider-track-radius: 999px;
+  --slider-thumb-radius: 50%;
+  --slider-track-color: #28306C;
+  --slider-fill-color: #E8BE54;
+  --slider-thumb-color: #F6ECD4;
+  --attr-min: 3;
+  --attr-max: 20;
+  --control-value: 20;
+  --slider-progress: calc((var(--control-value) - var(--attr-min)) / (var(--attr-max) - var(--attr-min)) * 100%);
+  appearance: none;
+  inline-size: 112px;
+  block-size: 1.7rem;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  block-size: var(--slider-track-size);
+  border-radius: var(--slider-track-radius);
+  background: linear-gradient(to right, var(--slider-fill-color) var(--slider-progress), var(--slider-track-color) var(--slider-progress));
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  margin-block-start: calc((var(--slider-track-size) - var(--slider-thumb-size)) / 2);
+  border: 2px solid var(--void);
+  border-radius: var(--slider-thumb-radius);
+  background: var(--slider-thumb-color);
+}
+input[type="range"]::-moz-range-track { block-size: var(--slider-track-size); border-radius: var(--slider-track-radius); background: var(--slider-track-color); }
+input[type="range"]::-moz-range-progress { block-size: var(--slider-track-size); border-radius: var(--slider-track-radius); background: var(--slider-fill-color); }
+input[type="range"]::-moz-range-thumb { inline-size: var(--slider-thumb-size); block-size: var(--slider-thumb-size); border: 2px solid var(--void); border-radius: var(--slider-thumb-radius); background: var(--slider-thumb-color); }
+
+/* Compact Highlight Strip (Small, High-Signal Proof Takeaways Below Visual) */
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (max-width: 860px) { .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .highlights { grid-template-columns: 1fr; } }
+.hi {
+  background: rgba(16, 21, 56, 0.72);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 11px 13px;
+  font-size: 0.82rem;
+  color: var(--orbit);
+  line-height: 1.44;
+}
+.hi b {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-block-end: 4px;
+}
+.hi.gold b { color: var(--gold); }
+.hi.ember b { color: var(--ember); }
+.hi.emerald b { color: var(--emerald); }
+.hi.cyan b { color: var(--cyan); }
+.hi strong { color: var(--cream); font-weight: 600; }
+
+/* Collapsible Full Data & Share Drawer */
+details.drawer {
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  overflow: hidden;
+}
+details.drawer > summary {
+  list-style: none;
+  padding: 11px 16px;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--gold);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+}
+details.drawer > summary::-webkit-details-marker { display: none; }
+details.drawer > summary::after { content: "+"; font-size: 1.1rem; color: var(--orbit); }
+details.drawer[open] > summary::after { content: "\2212"; }
+details.drawer[open] > summary { border-bottom: 1px solid var(--rule); }
+.drawer-body { padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 14px; }
+
+.table-wrapper { overflow: auto; max-inline-size: 100%; border: 1px solid var(--rule); border-radius: 10px; container-type: inline-size; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 0.83rem; }
+caption { text-align: left; padding: 9px 12px 5px; font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gold); }
+thead th { background: #161C4D; color: var(--orbit); font-size: 0.72rem; text-transform: uppercase; padding: 8px 11px; text-align: left; border-bottom: 1px solid var(--rule-hi); white-space: nowrap; }
+tbody th, tbody td { padding: 8px 11px; border-bottom: 1px solid rgba(35, 42, 94, 0.7); text-align: left; vertical-align: top; }
+tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+@container (width < 560px) {
+  table, thead, tbody, tr, th, td { display: block; }
+  thead { display: none; }
+  tbody tr { margin: 8px; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+  tbody th { background: #161C4D; color: var(--gold); }
+  tbody td { display: flex; justify-content: space-between; gap: 10px; text-align: right; white-space: normal; }
+  tbody td::before { content: attr(data-label); font-family: var(--font-mono); font-size: 0.7rem; color: var(--orbit); text-align: left; }
+}
+.share-box { background: rgba(5, 8, 22, 0.7); border: 1px solid var(--rule); border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.share-box pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--font-body); font-size: 0.84rem; line-height: 1.5; color: var(--cream); }
+
+/* Closing Wisdom (Poem + Sources at the Very End, Outside the Visual) */
+.wisdom-wrap {
+  margin-block-start: 6px;
+  padding: 22px 24px 18px;
+  border-top: 1px solid rgba(232, 190, 84, 0.6);
+  border-bottom: 1px solid rgba(232, 190, 84, 0.6);
+  background: linear-gradient(90deg, rgba(232, 190, 84, 0.055), transparent 65%);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.wisdom-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+@media (max-width: 760px) { .wisdom-grid { grid-template-columns: 1fr; } }
+.wisdom-grid p { margin: 0; font-family: var(--font-display); }
+.wisdom-grid .en { font-size: 1.04rem; line-height: 1.62; color: var(--cream); }
+.wisdom-grid .tg { font-size: 0.98rem; line-height: 1.64; color: var(--orbit); }
+.wisdom-grid span { display: block; }
+.refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(57, 67, 142, 0.55);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+<div class="page">
+  <header class="topbar">
+    <h1 id="main-content" tabindex="-1">Smallest model first</h1>
+    <div class="topbar-meta">Circos Astrolabe &middot; <b>80&times;</b> Dec 2026 Spread &middot; <b>1,048,575</b> Steps, <b>0</b> Errors &middot; <b>&minus;71.7%</b> Claude Code LP &middot; <a href="https://mithridatemelik.github.io/books/">Books &amp; PDFs &nearr;</a></div>
+  </header>
+
+  <main>
+    <section class="stage-card" id="observatoryShell" aria-label="Unified Circos Astrolabe Proof Observatory">
+      <div class="canvas-frame">
+        <canvas id="orrery" width="1920" height="1200" role="img" aria-label="Unified Circos Astrolabe visualization uniting December 2026 80x model output price rings, outer Circos ribbons for 7 measured MAKER models, left-hemisphere ICLR 2026 one-shot collapse walls, right-hemisphere 1,048,575-step golden core spiral, embedded survival cliff curve, and logarithmic k-vote cost proof."></canvas>
+        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="cinemaProgress"></div></div>
+      </div>
+
+      <div class="dock" aria-label="Playback and simulation controls">
+        <div class="dock-group" role="group" aria-label="Cinema chapters">
+          <button type="button" class="btn gold" id="playToggle">Pause</button>
+          <button type="button" class="btn" id="replayBtn">Replay</button>
+          <button type="button" class="btn active" data-scene="0">1 &middot; 80&times; Rings</button>
+          <button type="button" class="btn" data-scene="1">2 &middot; Collapse</button>
+          <button type="button" class="btn" data-scene="2">3 &middot; Core &amp; Chords</button>
+          <button type="button" class="btn" data-scene="3">4 &middot; Live</button>
+          <button type="button" class="btn" data-scene="4">5 &middot; Claude Code LP</button>
+        </div>
+
+        <div class="dock-group">
+          <label class="ctrl" for="disks">
+            <span>Disks</span>
+            <input type="range" id="disks" min="3" max="20" step="1" value="20" aria-valuetext="20 disks, 1,048,575 moves">
+            <output id="disksOut" for="disks">20 &middot; 1.05M</output>
+          </label>
+          <label class="ctrl" for="model">
+            <span>Model</span>
+            <select id="model" aria-label="Measured model">
+              <option value="oss">gpt-oss-20B (3.58%)</option>
+              <option value="mini" selected>gpt-4.1-mini (0.22%)</option>
+              <option value="o3">o3-mini (0.18%)</option>
+              <option value="ds">deepseek-v3.1 (5.69%)</option>
+              <option value="nano">gpt-4.1-nano (35.7%)</option>
+              <option value="h45">haiku-4.5 (18.4%)</option>
+            </select>
+          </label>
+          <label class="ctrl" for="votes">
+            <input type="checkbox" id="votes" checked>
+            <span>Vote k-lead</span>
+          </label>
+          <button type="button" class="btn" id="burstBtn">Trial</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Small Highlight Strip Below Visual -->
+    <section class="highlights" aria-label="Key 2026 proof highlights">
+      <div class="hi emerald"><b>1 &middot; Logarithmic Vote Proof</b>Unchecked <code>(1&minus;q)<sup>S</sup></code> collapses at median <strong>315 steps</strong> (<code>q=0.22%</code>). Ahead-by-<code>k</code> voting grows as <strong>O(ln S)</strong>: 1,000&times; longer task only lifts <code>k</code> from <strong>2 &rarr; 3</strong>.</div>
+      <div class="hi ember"><b>2 &middot; ICLR 2026 Self-Conditioning</b>Sinha et al. proved prior slips in context breed cascading errors &mdash; uncured by parameter scale. 1-turn caps: <strong>432</strong> (Claude-4 Sonnet) &amp; <strong>~2,100</strong> (GPT-5 Thinking).</div>
+      <div class="hi gold"><b>3 &middot; Dec 2026 80&times; Price Spread</b>Flagships (<code>Fable 5.2</code>, <code>GPT-6.3 Astra</code> at <strong>$40/M</strong>) remain <strong>80&times;</strong> small core models (<code>Haiku 5.5</code>, <code>GPT-6 Luna</code> at <strong>$0.50/M</strong>): 3 voted calls spend <strong>&lt;4%</strong>.</div>
+      <div class="hi cyan"><b>4 &middot; Claude Code LP Router (&minus;71.7%)</b>Frame routing as a Linear Program: <code>min &Sigma; c<sub>i,m</sub>x<sub>i,m</sub></code> s.t. <code>&Sigma; (&minus;ln P)x &le; &minus;ln T</code>. Beats All-Sonnet (<strong>95%</strong> vs 90.4%) for <strong>13.6% less</strong>, saving <strong>71.7%</strong> vs All-Fable via subagent <code>model:</code> / proxy gates.</div>
+    </section>
+
+    <details class="drawer">
+      <summary>Open 2025&ndash;2026 Benchmark Table, Shareable LinkedIn Post &amp; 1200&times;1200 Card Download</summary>
+      <div class="drawer-body">
+        <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="cap-m">
+          <table>
+            <caption id="cap-m">MAKER 7-Model Measured Benchmark (arXiv:2511.09030) &amp; Dec 2026 Core Projection</caption>
+            <thead>
+              <tr><th scope="col">Model</th><th scope="col">Error q</th><th scope="col">k (1M)</th><th scope="col">Calls/step</th><th scope="col">Paper Cost</th><th scope="col">Dec '26 $0.50 Core</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">gpt-oss-20B</th><td data-label="Error q">3.58%</td><td data-label="k">6</td><td data-label="Calls/step">6.46</td><td data-label="Paper Cost">$1.7K</td><td data-label="Dec '26 Core">$3,741</td></tr>
+              <tr><th scope="row">gpt-4.1-mini (0-error run)</th><td data-label="Error q">0.22%</td><td data-label="k">3</td><td data-label="Calls/step">3.01</td><td data-label="Paper Cost">$3.5K</td><td data-label="Dec '26 Core">$850</td></tr>
+              <tr><th scope="row">o3-mini (low)</th><td data-label="Error q">0.18%</td><td data-label="k">3</td><td data-label="Calls/step">3.01</td><td data-label="Paper Cost">$9.4K</td><td data-label="Dec '26 Core">$845</td></tr>
+              <tr><th scope="row">deepseek-v3.1</th><td data-label="Error q">5.69%</td><td data-label="k">6</td><td data-label="Calls/step">6.77</td><td data-label="Paper Cost">$14.6K</td><td data-label="Dec '26 Core">$3,564</td></tr>
+              <tr><th scope="row">gpt-4.1-nano</th><td data-label="Error q">35.71%</td><td data-label="k">29</td><td data-label="Calls/step">101.47</td><td data-label="Paper Cost">$41.9K</td><td data-label="Dec '26 Core">$44,794</td></tr>
+              <tr><th scope="row">haiku-4.5</th><td data-label="Error q">18.39%</td><td data-label="k">12</td><td data-label="Calls/step">18.98</td><td data-label="Paper Cost">$71.2K</td><td data-label="Dec '26 Core">$5,852</td></tr>
+              <tr><th scope="row">llama-3.2-3B</th><td data-label="Error q">100.0%</td><td data-label="k">&infin;</td><td data-label="Calls/step">&infin;</td><td data-label="Paper Cost">cannot finish</td><td data-label="Dec '26 Core">&mdash;</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="share-box">
+<pre id="postText">A small model, one step at a time — and how to turn that proof into a Linear Program for enterprise &amp; Claude Code cost savings going into 2027.
+
+In late 2025, Meyerson et al. (arXiv:2511.09030) solved a 20-disk Towers of Hanoi — 1,048,575 dependent steps, 0 errors — using a small model (gpt-4.1-mini), one isolated step at a time, with ahead-by-k voting (k = 3).
+
+Three 2026 proofs show why the principle still stands:
+
+1. Math: At 99.78% per-step accuracy (q = 0.22%), unchecked runs collapse by step 315 (median) and drop below 1% by step 2,091. With ahead-by-k voting, k scales only as O(ln S) — going 1,000x longer (1,023 → 1,048,575) moves k from 2 to 3.
+2. ICLR 2026 (Sinha et al., arXiv:2509.09677): Proved "self-conditioning" makes prior slips in context trigger cascading errors — uncured by scaling model size alone. Even with exact plans upfront, 1-turn runs capped at 432 steps (Claude-4 Sonnet) and ~2,100 steps (GPT-5 Thinking).
+3. Dec 2026 pricing: Flagships (Claude Fable 5.2, GPT-6.3 Astra at $40/M output) still cost 80x small models (Claude Haiku 5.5, GPT-6 Luna at $0.50/M). Three voted small calls still spend under 4% of a single frontier pass.
+
+How engineering teams can apply this directly in Claude Code (Linear Programming for inference):
+Take the log of the reliability constraint and model selection becomes an exact Linear Program: minimize total cost Σ N_i c_{i,m} x_{i,m} subject to Σ N_i (−ln P_{i,m}) x_{i,m} ≤ −ln(T_target).
+On a 100-step Claude Code sprint (verified in our open scipy LP script):
+- Routing search, translation &amp; boilerplate (45 steps) to Haiku 5.5 ($0.50/M) + schema/test gates,
+- Scoped unit-test edits (30 steps) 82% Haiku / 18% Sonnet + pytest/tsc checks,
+- Multi-file refactors &amp; architecture choke-points (25 steps) to Opus/Fable only on escalation,
+achieves 95.0% sprint reliability for $3.94 — beating All-Sonnet (90.4% at $4.56) while cutting 71.7% vs All-Fable ($13.92) and 47.3% vs All-Opus ($7.48). You can wire this today with Claude Code subagent model routing + deterministic test hooks or a lightweight local routing proxy.
+
+Honest limits: write deterministic code wherever rules are formal; EPFL &amp; Apple ML (LEAD, arXiv:2603.06870, Mar 2026) showed memoryless steps need short lookahead on rare choke-points; and automatic decomposition of open-ended tasks remains open.
+
+Interactive Circos Astrolabe + Claude Code LP Router:
+https://mithridatemelik.github.io/books/smallest-model-first/
+
+All public books, PDFs, notebooks &amp; open Python proofs:
+https://mithridatemelik.github.io/books/
+https://github.com/mithridatemelik/books
+
+Only in wonder did the smallest number, one, come into view,
+yet no number was ever built without the one in view.
+You alone are one, and we are the other numbers;
+only You know where You go, from one to the next.
+
+Juz bo hayrat kamtarin shumor, yak, naomad peshi nazar,
+Lekin adade sokhta nashud be yak dar nazar.
+Tanho tu yaki va mo shumori digarem,
+Faqat tu doni, ki kujo ravi az yak to digar.</pre>
+          <div class="dock-group">
+            <button type="button" class="btn gold" id="copyBtn">Copy LinkedIn Post</button>
+            <a class="btn" href="social-card-1200x1200.png" download="smallest-model-first-2026-card.png" style="text-decoration:none;display:inline-flex;align-items:center;">Download 1200&times;1200 Card</a>
+            <a class="btn" href="https://github.com/mithridatemelik/books" style="text-decoration:none;display:inline-flex;align-items:center;">Books &amp; PDFs Repo</a>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <!-- Closing Wisdom & Primary Sources at the End (Outside the Visualization) -->
+    <footer class="wisdom-wrap" aria-label="Closing wisdom and research sources">
+      <div class="wisdom-grid">
+        <p class="en">
+          <span>Only in wonder did the smallest number, one, come into view,</span>
+          <span>yet no number was ever built without the one in view.</span>
+          <span>You alone are one, and we are the other numbers;</span>
+          <span>only You know where You go, from one to the next.</span>
+        </p>
+        <p class="tg" lang="tg-Latn">
+          <span>Juz bo hayrat kamtarin shumor, yak, naomad peshi nazar,</span>
+          <span>Lekin adade sokhta nashud be yak dar nazar.</span>
+          <span>Tanho tu yaki va mo shumori digarem,</span>
+          <span>Faqat tu doni, ki kujo ravi az yak to digar.</span>
+        </p>
+      </div>
+      <div class="refs">
+        <span><a href="https://arxiv.org/abs/2511.09030">Meyerson et al. (MAKER, 2025)</a></span>
+        <span><a href="https://arxiv.org/abs/2506.06941">Shojaee et al. (Apple ML, 2025)</a></span>
+        <span><a href="https://arxiv.org/abs/2509.09677">Sinha et al. (ICLR 2026)</a></span>
+        <span><a href="https://arxiv.org/abs/2603.06870">Pushkin &amp; Abb&eacute; (LEAD, Mar 2026)</a></span>
+        <span><a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic Dec 2026</a> &middot; <a href="https://developers.openai.com/api/docs/pricing">OpenAI Dec 2026</a></span>
+        <span><a href="https://mithridatemelik.github.io/books/">Books &amp; PDFs Portal</a></span>
+        <span><a href="https://github.com/mithridatemelik/books">Books Source Repo</a></span>
+        <span><a href="https://github.com/mithridatemelik/smallest-model-first">Standalone Repo</a></span>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  // Measured MAKER study models arranged on the outer Circos ideogram arc (right-upper to lower-right)
+  const CIRCOS_MODELS = [
+    { id: "oss",  name: "gpt-oss-20B",   q: 0.0358, price: 0.20, tok: 1104, paperK: 6,  paperCost: "$1.7K",  color: "#44D7A8", a0: -74, a1: -55 },
+    { id: "mini", name: "gpt-4.1-mini",  q: 0.0022, price: 1.60, tok: 538,  paperK: 3,  paperCost: "$3.5K",  color: "#E8BE54", a0: -52, a1: -28 },
+    { id: "o3",   name: "o3-mini (low)", q: 0.0018, price: 4.40, tok: 535,  paperK: 3,  paperCost: "$9.4K",  color: "#5CC8E8", a0: -25, a1: -6 },
+    { id: "ds",   name: "deepseek-v3.1", q: 0.0569, price: 1.70, tok: 1004, paperK: 6,  paperCost: "$14.6K", color: "#8E9CF0", a0: -3,  a1: 16 },
+    { id: "nano", name: "gpt-4.1-nano",  q: 0.3571, price: 0.40, tok: 842,  paperK: 29, paperCost: "$41.9K", color: "#D49B6A", a0: 19,  a1: 38 },
+    { id: "h45",  name: "haiku-4.5",     q: 0.1839, price: 5.00, tok: 588,  paperK: 12, paperCost: "$71.2K", color: "#EC8668", a0: 41,  a1: 58 }
+  ];
+  const MODEL_MAP = Object.fromEntries(CIRCOS_MODELS.map((m) => [m.id, m]));
+
+  // Concentric Dec 2026 Output Price Rings (AREA === official $/1M output tokens)
+  const PRICE_RINGS = [
+    { tag: "Fable 5.2 / Astra \u00B7 $40 (80\u00D7)", price: 40.00, rFrac: Math.sqrt(40 / 40),   stroke: "#EC8668", fill: "rgba(236,134,104,0.038)", labelAng: -98 },
+    { tag: "Opus 5.6 \u00B7 $20 (40\u00D7)",          price: 20.00, rFrac: Math.sqrt(20 / 40),   stroke: "#9FA8E8", fill: "rgba(159,168,232,0.03)",  labelAng: -106 },
+    { tag: "Sonnet 5.6 / Sol \u00B7 $10 (20\u00D7)",  price: 10.00, rFrac: Math.sqrt(10 / 40),   stroke: "#7B88D8", fill: "rgba(123,136,216,0.04)",  labelAng: -116 },
+    { tag: "Terra / 5.4 mini \u00B7 $5 (10\u00D7)",   price: 5.00,  rFrac: Math.sqrt(5 / 40),    stroke: "#5CC8E8", fill: "rgba(92,200,232,0.05)",   labelAng: 118 },
+    { tag: "5.4 nano \u00B7 $1.25 (2.5\u00D7)",       price: 1.25,  rFrac: Math.sqrt(1.25 / 40), stroke: "#44D7A8", fill: "rgba(68,215,168,0.075)",  labelAng: 104 },
+    { tag: "Haiku 5.5 / Luna \u00B7 $0.50 (1\u00D7)", price: 0.50,  rFrac: Math.sqrt(0.50 / 40), stroke: "#E8BE54", fill: "rgba(232,190,84,0.22)",   labelAng: 90 }
+  ];
+
+  // Empirical Monolithic Collapse Walls (Left Hemisphere)
+  const WALLS = [
+    { steps: 255,  label: "255 \u00B7 Apple '25 LRMs",     col: "rgba(236,134,104,0.68)", ty: 445 },
+    { steps: 432,  label: "432 \u00B7 Claude-4 Sonnet",    col: "rgba(236,134,104,0.84)", ty: 525 },
+    { steps: 2100, label: "2,100 \u00B7 GPT-5 (ICLR '26)", col: "#EC8668",                ty: 605 }
+  ];
+
+  const SCENE_DURS = [5.2, 5.8, 7.2, 8.0, 9.0];
+  const SCENE_TAGS = [
+    "ACT 1 \u00B7 CONCENTRIC 80\u00D7 PRICE GEOMETRY (DEC 2026)",
+    "ACT 2 \u00B7 LEFT HEMISPHERE COLLAPSE (SELF-CONDITIONING, ICLR 2026)",
+    "ACT 3 \u00B7 GOLDEN CORE SPIRAL & CIRCOS MODEL CHORDS",
+    "ACT 4 \u00B7 UNIFIED INTERACTIVE PROOF OBSERVATORY",
+    "ACT 5 \u00B7 CLAUDE CODE LINEAR PROGRAMMING ROUTER (\u221271.7% VS FABLE)"
+  ];
+
+  // Exact verified scipy.optimize.linprog solution for a 100-step Claude Code sprint (T >= 95.0%)
+  const LP_TASKS = [
+    { name: "45 Search / Lint / Translate",  route: "100% Haiku 5.5 ($0.50/M)",     tierIdx: 5, col: "#E8BE54", a0: -72, a1: -32 },
+    { name: "30 Unit Tests & Scoped Edits",  route: "82% Haiku + 18% Sonnet + Gate", tierIdx: 2, col: "#44D7A8", a0: -28, a1: 8 },
+    { name: "18 Multi-File Refactors",       route: "100% Opus 5.6 ($20/M)",        tierIdx: 1, col: "#9FA8E8", a0: 12,  a1: 38 },
+    { name: "7 Architecture Choke-Points",   route: "100% Opus / Fable Escalation", tierIdx: 0, col: "#EC8668", a0: 42,  a1: 62 }
+  ];
+
+  const $ = (id) => document.getElementById(id);
+  const canvas = $("orrery");
+  const ctx = canvas.getContext("2d");
+  const shell = $("observatoryShell");
+  const disksEl = $("disks");
+  const modelEl = $("model");
+  const votesEl = $("votes");
+  const playToggle = $("playToggle");
+  const replayBtn = $("replayBtn");
+  const burstBtn = $("burstBtn");
+  const sceneBtns = Array.from(document.querySelectorAll("[data-scene]"));
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  // 1,650 phyllotaxis stars across the astrolabe
+  const N_STARS = 1650;
+  const GA = 2.399963229728653;
+  const stars = [];
+  for (let i = 0; i < N_STARS; i++) {
+    const f = (i + 0.5) / N_STARS;
+    stars.push({ f, rU: Math.sqrt(f), a: i * GA });
+  }
+
+  let playing = !reducedMotion.matches;
+  let offscreen = false;
+  let scene = reducedMotion.matches ? 3 : 0;
+  let elapsed = reducedMotion.matches ? SCENE_DURS[3] : 0;
+  let clock = 0;
+  let lastTs = 0;
+  let rafId = 0;
+  let burstT = 1;
+  let failFrac = 2;
+  let hoveredModelId = null;
+  let cur = null;
+
+  function fmtInt(n) { return Math.round(n).toLocaleString("en-US"); }
+  function fmtShort(n) { return n >= 1e6 ? (n / 1e6).toFixed(2) + "M" : n >= 1e3 ? (n / 1e3).toFixed(1) + "K" : String(n); }
+  function fmtPct(x) { return x >= 0.9995 ? ">99.9%" : x < 0.0001 ? "<0.01%" : (x * 100).toFixed(1) + "%"; }
+  function fmtMoney(x) { return x < 0.01 ? "<$0.01" : x < 100 ? "$" + x.toFixed(2) : "$" + fmtInt(x); }
+  function easeOut(x) { const t = Math.max(0, Math.min(1, x)); return 1 - Math.pow(1 - t, 3); }
+  function deg2rad(d) { return (d * Math.PI) / 180; }
+
+  function syncSlider() {
+    disksEl.style.setProperty("--attr-min", disksEl.min);
+    disksEl.style.setProperty("--attr-max", disksEl.max);
+    disksEl.style.setProperty("--control-value", disksEl.value);
+    const d = Number(disksEl.value);
+    const S = Math.pow(2, d) - 1;
+    $("disksOut").textContent = `${d} \u00B7 ${fmtShort(S)}`;
+    disksEl.setAttribute("aria-valuetext", `${d} disks, ${fmtInt(S)} moves`);
+  }
+
+  function computeFor(modelId) {
+    const d = Number(disksEl.value);
+    const S = Math.pow(2, d) - 1;
+    const m = MODEL_MAP[modelId] || MODEL_MAP.mini;
+    const q = m.q, p = 1 - q, r = q / p;
+    let k = 1;
+    if (votesEl.checked) {
+      const rhs = Math.pow(0.95, -1 / S) - 1;
+      k = Math.max(1, Math.ceil(Math.log(rhs) / Math.log(r)));
+      while (k < 4000 && S * Math.log(1 / (1 + Math.pow(r, k))) < Math.log(0.95)) k++;
+    }
+    const rk = Math.pow(r, k);
+    const pStep = 1 / (1 + rk);
+    const pFull = Math.exp(S * Math.log(pStep));
+    const pRaw = Math.exp(S * Math.log(p));
+    const callsStep = votesEl.checked ? (k / (p - q)) * ((1 - rk) / (1 + rk)) : 1;
+    const costStudy = S * callsStep * m.tok * m.price / 1e6;
+    const costCore = S * callsStep * m.tok * 0.50 / 1e6;
+    const costFlagship = S * m.tok * 40.00 / 1e6;
+    const pctFlagship = costFlagship > 0 ? (costCore / costFlagship) * 100 : 0;
+    const h50 = Math.log(0.5) / Math.log(p);
+    return { d, S, m, k, pFull, pRaw, callsStep, costStudy, costCore, pctFlagship, h50 };
+  }
+
+  function sampleFail(res, randomized) {
+    if (res.pFull >= 0.999999) return 2;
+    const u = randomized ? Math.random() : 0.5;
+    const failed = randomized ? (Math.random() > res.pFull) : (res.pFull < 0.5);
+    if (!failed) return 2;
+    if (res.pFull <= 1e-12) return 0.01;
+    return Math.min(0.95, Math.max(0.015, Math.log(1 - u * (1 - res.pFull)) / Math.log(res.pFull)));
+  }
+
+  function updateControlsUI() {
+    sceneBtns.forEach((b, i) => b.classList.toggle("active", i === scene));
+    playToggle.textContent = playing ? "Pause" : "Play";
+  }
+
+  // Draw text curved along an upper/lower circular arc (Nadieh Bremer astrolabe craft!)
+  function drawArcLabel(text, cx, cy, radius, centerAngleRad, color, font, flipBottom) {
+    ctx.save();
+    ctx.font = font;
+    ctx.fillStyle = color;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    const totalW = ctx.measureText(text).width;
+    const totalAng = totalW / radius;
+    let curAng = flipBottom ? centerAngleRad + totalAng / 2 : centerAngleRad - totalAng / 2;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      const cw = ctx.measureText(ch).width;
+      const half = (cw / 2) / radius;
+      curAng += flipBottom ? -half : half;
+      ctx.save();
+      ctx.translate(cx + Math.cos(curAng) * radius, cy + Math.sin(curAng) * radius);
+      ctx.rotate(curAng + (flipBottom ? -Math.PI / 2 : Math.PI / 2));
+      ctx.fillText(ch, 0, 0);
+      ctx.restore();
+      curAng += flipBottom ? -half : half;
+    }
+    ctx.restore();
+  }
+
+  function getLayout() {
+    const isNarrow = canvas.clientWidth > 0 && canvas.clientWidth < 680;
+    const W = isNarrow ? 1280 : 1920;
+    const H = isNarrow ? 1280 : 1200;
+    const cx = isNarrow ? W * 0.50 : W * 0.535;
+    const cy = H * 0.505;
+    const maxR = isNarrow ? W * 0.345 : H * 0.375;
+    return { isNarrow, W, H, cx, cy, maxR };
+  }
+
+  function draw() {
+    const activeId = hoveredModelId || modelEl.value;
+    const res = computeFor(activeId);
+    cur = res;
+    const { isNarrow, W, H, cx, cy, maxR } = getLayout();
+    if (canvas.width !== W || canvas.height !== H) {
+      canvas.width = W;
+      canvas.height = H;
+    }
+
+    const pS = Math.min(1, elapsed / SCENE_DURS[scene]);
+    const rot = reducedMotion.matches ? 0 : clock * 0.035;
+
+    ctx.clearRect(0, 0, W, H);
+
+    // 1. Celestial radial depth & astrolabe precision dial
+    const bg = ctx.createRadialGradient(cx, cy, maxR * 0.04, cx, cy, maxR * 1.5);
+    bg.addColorStop(0, "rgba(232,190,84,0.13)");
+    bg.addColorStop(0.38, "rgba(28,38,108,0.34)");
+    bg.addColorStop(1, "rgba(5,8,22,0)");
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle astrolabe degree ring + 24 meridian spokes
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(rot);
+    ctx.strokeStyle = "rgba(232,190,84,0.08)";
+    ctx.lineWidth = 1.1;
+    for (let i = 0; i < 24; i++) {
+      const a = (i * Math.PI) / 12;
+      ctx.beginPath();
+      ctx.moveTo(Math.cos(a) * maxR * 0.14, Math.sin(a) * maxR * 0.14);
+      ctx.lineTo(Math.cos(a) * maxR * 1.05, Math.sin(a) * maxR * 1.05);
+      ctx.stroke();
+    }
+    ctx.strokeStyle = "rgba(159,168,232,0.20)";
+    for (let i = 0; i < 120; i++) {
+      const a = (i * Math.PI) / 60;
+      const rIn = i % 5 === 0 ? maxR * 1.01 : maxR * 1.032;
+      ctx.beginPath();
+      ctx.moveTo(Math.cos(a) * rIn, Math.sin(a) * rIn);
+      ctx.lineTo(Math.cos(a) * maxR * 1.05, Math.sin(a) * maxR * 1.05);
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    // 2. Concentric Dec 2026 Output Price Rings (AREA === Price per 1M Output Tokens)
+    const reveal = scene === 0 ? easeOut(Math.min(1, pS * 1.3)) : 1;
+    for (let i = 0; i < PRICE_RINGS.length; i++) {
+      const pr = PRICE_RINGS[i];
+      const st = scene === 0 ? Math.max(0, Math.min(1, (reveal - (PRICE_RINGS.length - 1 - i) * 0.08) / 0.45)) : 1;
+      if (st <= 0.01) continue;
+      const rad = maxR * pr.rFrac * (0.86 + 0.14 * st);
+      ctx.save();
+      ctx.globalAlpha = st;
+      ctx.beginPath();
+      ctx.arc(cx, cy, rad, 0, Math.PI * 2);
+      ctx.fillStyle = pr.fill;
+      ctx.fill();
+      ctx.lineWidth = i === 0 ? 2.6 : i === PRICE_RINGS.length - 1 ? 3.5 : 1.5;
+      ctx.strokeStyle = pr.stroke;
+      if (i === 1 || i === 3) ctx.setLineDash([6, 6]);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.restore();
+
+      // Subtle curved price label engraved directly along the ring circumference!
+      if (st > 0.75 && i < 4) {
+        const flip = pr.labelAng > 0;
+        drawArcLabel(
+          pr.tag,
+          cx, cy,
+          rad - (flip ? -15 : 15),
+          deg2rad(pr.labelAng),
+          i === 0 ? "rgba(236,134,104,0.92)" : "rgba(214,220,255,0.75)",
+          '500 14.5px "IBM Plex Mono", monospace',
+          flip
+        );
+      }
+    }
+
+    // 3. SPLIT HEMISPHERE ASTROLABE: LEFT = Monolithic Collapse, RIGHT = Checked 1,048,575 Spiral
+    const spT = scene >= 2 ? (scene === 2 ? easeOut(Math.min(1, pS * 1.15)) : easeOut(burstT)) : 0;
+    const stopR = scene === 2 ? 2 : failFrac;
+    const wallFracMax = Math.max(0.24, Math.min(0.60, Math.log10(2100) / Math.log10(Math.max(10, res.S))));
+    const wallRMax = maxR * (0.14 + 0.84 * wallFracMax);
+
+    if (scene >= 1) {
+      const mP = scene === 1 ? easeOut(Math.min(1, pS * 1.25)) : 1;
+      const r0 = maxR * 0.14;
+      const span = maxR * 0.845;
+
+      // Paint phyllotaxis data field across BOTH hemispheres for dramatic visual contrast!
+      for (let i = 0; i < N_STARS; i++) {
+        const st = stars[i];
+        const dist = r0 + st.rU * span;
+        const a = st.a + rot * 0.4;
+        const x = cx + Math.cos(a) * dist;
+        const y = cy + Math.sin(a) * dist;
+        const isLeft = x < cx - 3;
+
+        if (isLeft) {
+          // Left hemisphere: monolithic wave stops dead at ICLR 2026 self-conditioning wall!
+          if (dist < (r0 + (wallRMax - r0) * mP)) {
+            const nearWall = dist > wallRMax - 18 && mP > 0.85;
+            ctx.beginPath();
+            ctx.arc(x, y, nearWall ? 4.3 : 2.9, 0, Math.PI * 2);
+            ctx.fillStyle = nearWall ? "#EC8668" : "rgba(232,190,84,0.36)";
+            ctx.fill();
+          } else if (mP > 0.6) {
+            ctx.beginPath();
+            ctx.arc(x, y, 1.9, 0, Math.PI * 2);
+            ctx.fillStyle = "rgba(114,124,190,0.12)";
+            ctx.fill();
+          }
+        } else if (scene >= 2 && st.f <= spT) {
+          // Right hemisphere: Golden Core Checked Spiral clearing ALL 1,048,575 steps!
+          let col, rad = 3.6;
+          if (st.f < stopR) {
+            const head = st.f > spT - 0.03 && spT < 0.995;
+            col = head ? "#FFFFFF" : (votesEl.checked && i % 5 === 0 ? "#44D7A8" : "#E8BE54");
+            if (head) rad = 5.2;
+          } else if (st.f < stopR + 0.03) {
+            col = "#EC8668";
+            rad = 5.0;
+          } else {
+            col = "rgba(114,124,190,0.14)";
+            rad = 2.2;
+          }
+          ctx.beginPath();
+          ctx.arc(x, y, rad, 0, Math.PI * 2);
+          ctx.fillStyle = col;
+          ctx.fill();
+        }
+      }
+
+      // Draw the 3 Empirical Collapse Shatter Arcs on the Left Hemisphere
+      const logS = Math.log10(Math.max(10, res.S));
+      WALLS.forEach((w, idx) => {
+        if (res.S <= w.steps) return;
+        const frac = Math.max(0.18, Math.min(0.62, Math.log10(w.steps) / logS));
+        const wr = maxR * (0.14 + 0.84 * frac) * (0.2 + 0.8 * mP);
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(cx, cy, wr, Math.PI * 0.57, Math.PI * 1.43);
+        ctx.strokeStyle = w.col;
+        ctx.lineWidth = idx === 2 ? 4.8 : 2.1;
+        ctx.setLineDash(idx === 2 ? [12, 8] : [5, 7]);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.restore();
+      });
+
+      // Vertical Golden Meridian Divider separating Left (One-Shot) vs Right (Checked Core)
+      ctx.save();
+      ctx.strokeStyle = "rgba(246,236,212,0.22)";
+      ctx.lineWidth = 1.6;
+      ctx.setLineDash([6, 7]);
+      ctx.beginPath();
+      ctx.moveTo(cx, cy - maxR * 1.07);
+      ctx.lineTo(cx, cy + maxR * 1.07);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.restore();
+    }
+
+    // 4. OUTER CIRCOS IDEOGRAM RING + QUADRATIC BEZIER CHORDS (All 6 MAKER Models OR Act 5 Claude Code LP Router!)
+    const circosR = maxR * 1.115;
+    const circosW = 16;
+    const showCircos = scene >= 2 || hoveredModelId !== null;
+    const circosAlpha = scene === 2 ? easeOut(Math.min(1, pS * 1.6)) : showCircos ? 1 : 0.35;
+
+    ctx.save();
+    if (scene === 4) {
+      // ACT 5: CLAUDE CODE LINEAR PROGRAMMING ROUTING CHORDS (Task Arcs -> Exact Concentric Anthropic Ring!)
+      LP_TASKS.forEach((lt) => {
+        const a0 = deg2rad(lt.a0), a1 = deg2rad(lt.a1), aMid = (a0 + a1) / 2;
+        ctx.globalAlpha = 0.96;
+        ctx.beginPath();
+        ctx.arc(cx, cy, circosR, a0, a1);
+        ctx.strokeStyle = lt.col;
+        ctx.lineWidth = circosW + 4;
+        ctx.stroke();
+
+        // Bezier routing ribbon straight into the LP-assigned Anthropic concentric ring!
+        const targetR = maxR * PRICE_RINGS[lt.tierIdx].rFrac;
+        const sx = cx + Math.cos(aMid) * (circosR - circosW * 0.65);
+        const sy = cy + Math.sin(aMid) * (circosR - circosW * 0.65);
+        const tx = cx + Math.cos(aMid * 0.65) * targetR;
+        const ty = cy + Math.sin(aMid * 0.65) * targetR;
+        const ctrlX = cx + Math.cos(aMid + 0.18) * ((circosR + targetR) * 0.48);
+        const ctrlY = cy + Math.sin(aMid + 0.18) * ((circosR + targetR) * 0.48);
+        ctx.beginPath();
+        ctx.moveTo(sx, sy); ctx.quadraticCurveTo(ctrlX, ctrlY, tx, ty);
+        ctx.strokeStyle = lt.col;
+        ctx.globalAlpha = 0.82;
+        ctx.lineWidth = 4.2;
+        ctx.stroke();
+        ctx.beginPath(); ctx.arc(tx, ty, 6.5, 0, Math.PI * 2); ctx.fillStyle = lt.col; ctx.fill();
+
+        if (!isNarrow) {
+          const lx = cx + Math.cos(aMid) * (circosR + 24);
+          const ly = cy + Math.sin(aMid) * (circosR + 24);
+          ctx.globalAlpha = 1;
+          ctx.textAlign = "left";
+          ctx.font = '600 17.5px "IBM Plex Sans", sans-serif';
+          ctx.fillStyle = "#FFFFFF";
+          ctx.fillText(lt.name, lx, ly - 5);
+          ctx.font = '600 14px "IBM Plex Mono", monospace';
+          ctx.fillStyle = lt.col;
+          ctx.fillText(lt.route, lx, ly + 15);
+        }
+      });
+    } else {
+      CIRCOS_MODELS.forEach((cm) => {
+        const a0 = deg2rad(cm.a0);
+        const a1 = deg2rad(cm.a1);
+        const aMid = (a0 + a1) / 2;
+        const isActive = cm.id === activeId;
+
+        ctx.globalAlpha = isActive ? 1 : circosAlpha * 0.68;
+        ctx.beginPath();
+        ctx.arc(cx, cy, circosR, a0, a1);
+        ctx.strokeStyle = cm.color;
+        ctx.lineWidth = isActive ? circosW + 5 : circosW;
+        ctx.lineCap = "butt";
+        ctx.stroke();
+
+        if (showCircos) {
+          const sx = cx + Math.cos(aMid) * (circosR - circosW * 0.65);
+          const sy = cy + Math.sin(aMid) * (circosR - circosW * 0.65);
+          const coreAng = deg2rad(cm.a0 * 0.45);
+          const tx = cx + Math.cos(coreAng) * (maxR * 0.14);
+          const ty = cy + Math.sin(coreAng) * (maxR * 0.14);
+          const ctrlX = cx + Math.cos(aMid + 0.25) * (maxR * 0.42);
+          const ctrlY = cy + Math.sin(aMid + 0.25) * (maxR * 0.42);
+
+          ctx.beginPath();
+          ctx.moveTo(sx, sy);
+          ctx.quadraticCurveTo(ctrlX, ctrlY, tx, ty);
+          ctx.strokeStyle = cm.color;
+          ctx.globalAlpha = isActive ? 0.72 : 0.16;
+          ctx.lineWidth = isActive ? 3.4 : 1.4;
+          ctx.stroke();
+        }
+
+        if (!isNarrow) {
+          const lx = cx + Math.cos(aMid) * (circosR + 24);
+          const ly = cy + Math.sin(aMid) * (circosR + 24);
+          ctx.globalAlpha = isActive ? 1 : 0.76;
+          ctx.textAlign = "left";
+          ctx.font = isActive ? '600 18px "IBM Plex Sans", sans-serif' : '500 16px "IBM Plex Sans", sans-serif';
+          ctx.fillStyle = isActive ? "#FFFFFF" : "#D6DCF8";
+          ctx.fillText(cm.name, lx, ly - 5);
+          ctx.font = '600 14.5px "IBM Plex Mono", monospace';
+          ctx.fillStyle = cm.color;
+          ctx.fillText(`q=${(cm.q * 100).toFixed(2)}% \u00B7 k=${cm.paperK} \u00B7 ${cm.paperCost}`, lx, ly + 15);
+        }
+      });
+    }
+    ctx.restore();
+
+    // 5. LIVE GAMBLER'S RUIN VOTING RING + GOLDEN CORE ("1" = $0.50/M)
+    const coreR = maxR * PRICE_RINGS[PRICE_RINGS.length - 1].rFrac;
+    ctx.save();
+    if (votesEl.checked && scene >= 2) {
+      const wave = (clock * 0.85) % 1;
+      ctx.beginPath();
+      ctx.arc(cx, cy, coreR * (1.2 + 1.5 * wave), 0, Math.PI * 2);
+      ctx.strokeStyle = `rgba(68,215,168,${(1 - wave) * 0.65})`;
+      ctx.lineWidth = 2.4;
+      ctx.stroke();
+
+      // Orbiting emerald ballot arcs encoding live ahead-by-k voting + red-flagged spark deflection!
+      const nArcs = Math.min(res.k, 6);
+      for (let v = 0; v < nArcs; v++) {
+        const va = clock * 1.45 + (v * Math.PI * 2) / nArcs;
+        ctx.beginPath();
+        ctx.arc(cx, cy, coreR * 1.38, va, va + 0.42);
+        ctx.strokeStyle = "#44D7A8";
+        ctx.lineWidth = 3.8;
+        ctx.stroke();
+      }
+    }
+
+    const coreGlow = ctx.createRadialGradient(cx, cy, coreR * 0.2, cx, cy, coreR * 2.2);
+    coreGlow.addColorStop(0, "rgba(232,190,84,0.68)");
+    coreGlow.addColorStop(1, "rgba(232,190,84,0)");
+    ctx.fillStyle = coreGlow;
+    ctx.beginPath();
+    ctx.arc(cx, cy, coreR * 2.2, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, coreR, 0, Math.PI * 2);
+    ctx.fillStyle = "#E8BE54";
+    ctx.fill();
+    ctx.fillStyle = "#050816";
+    const sw = Math.max(7, coreR * 0.20);
+    const sh = coreR * 1.05;
+    ctx.beginPath();
+    ctx.roundRect(cx - sw / 2, cy - sh / 2, sw, sh, sw / 2);
+    ctx.fill();
+    ctx.restore();
+
+    // 6. EMBEDDED SCIENTIFIC MICRO-PLOTS (Left Dark-Sky Column — Pure Data Geometry, Zero Essays!)
+    if (!isNarrow) {
+      const px = 34;
+
+      // Top-left act stamp + dynamic horizon header
+      ctx.save();
+      ctx.textAlign = "left";
+      ctx.font = '600 15px "IBM Plex Mono", monospace';
+      ctx.fillStyle = "#E8BE54";
+      ctx.fillText(SCENE_TAGS[scene], px, 42);
+      ctx.font = '500 42px "Noto Serif", Georgia, serif';
+      ctx.fillStyle = "#F6ECD4";
+      ctx.fillText(`${fmtInt(res.S)} steps`, px, 96);
+      ctx.font = '600 18px "IBM Plex Mono", monospace';
+      ctx.fillStyle = votesEl.checked ? "#44D7A8" : "#EC8668";
+      ctx.fillText(
+        `${res.m.name} \u00B7 k=${votesEl.checked ? res.k : 1} \u00B7 ${fmtPct(res.pFull)} clean`,
+        px, 128
+      );
+
+      // MICRO-PLOT A (Top-Left): Exact Survival Probability P(clean) vs log10(S) [10^1 -> 10^6]
+      const g1x = px, g1y = 166, g1w = 372, g1h = 248;
+      ctx.fillStyle = "rgba(8, 12, 36, 0.88)";
+      ctx.strokeStyle = "rgba(57, 67, 142, 0.78)";
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.roundRect(g1x, g1y, g1w, g1h, 14);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.font = '600 14.5px "IBM Plex Mono", monospace';
+      ctx.fillStyle = "#E8BE54";
+      ctx.fillText("SURVIVAL CLIFF: P(CLEAN) vs LOG\u2081\u2080(STEPS)", g1x + 16, g1y + 28);
+
+      const ox = g1x + 42, oy = g1y + g1h - 42, gw = g1w - 64, gh = g1h - 92;
+      // Axes
+      ctx.strokeStyle = "rgba(159,168,232,0.35)";
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(ox, oy - gh); ctx.lineTo(ox, oy); ctx.lineTo(ox + gw, oy);
+      ctx.stroke();
+
+      // Axis ticks
+      ctx.font = '500 12px "IBM Plex Mono", monospace';
+      ctx.fillStyle = "#8C96D6";
+      ctx.textAlign = "right";
+      ctx.fillText("100%", ox - 6, oy - gh + 4);
+      ctx.fillText("50%",  ox - 6, oy - gh / 2 + 4);
+      ctx.fillText("0%",   ox - 6, oy + 4);
+      ctx.textAlign = "center";
+      [1, 2, 3, 4, 5, 6].forEach((exp) => {
+        const x = ox + ((exp - 1) / 5) * gw;
+        ctx.fillText(`10^${exp}`, x, oy + 18);
+      });
+
+      // Curve 1: Unchecked (1 - q)^S (plunging coral cliff!)
+      const q = res.m.q, p = 1 - q, r = q / p;
+      ctx.beginPath();
+      for (let j = 0; j <= 100; j++) {
+        const exp = 1 + (j / 100) * 5.02;
+        const Sstep = Math.pow(10, exp);
+        const yVal = Math.exp(Sstep * Math.log(p));
+        const gx = ox + ((exp - 1) / 5.02) * gw;
+        const gy = oy - yVal * gh;
+        if (j === 0) ctx.moveTo(gx, gy); else ctx.lineTo(gx, gy);
+      }
+      ctx.strokeStyle = "#EC8668";
+      ctx.lineWidth = 2.8;
+      ctx.stroke();
+
+      // Curve 2: Voted ahead-by-k plateau!
+      const pStepK = 1 / (1 + Math.pow(r, res.k));
+      ctx.beginPath();
+      for (let j = 0; j <= 100; j++) {
+        const exp = 1 + (j / 100) * 5.02;
+        const Sstep = Math.pow(10, exp);
+        const yVal = Math.exp(Sstep * Math.log(pStepK));
+        const gx = ox + ((exp - 1) / 5.02) * gw;
+        const gy = oy - yVal * gh;
+        if (j === 0) ctx.moveTo(gx, gy); else ctx.lineTo(gx, gy);
+      }
+      ctx.strokeStyle = "#44D7A8";
+      ctx.lineWidth = 3.0;
+      ctx.stroke();
+
+      // Marker vertical line at GPT-5 Thinking ICLR 2026 cap (2,100) & current S
+      const xGPT5 = ox + ((Math.log10(2100) - 1) / 5.02) * gw;
+      ctx.strokeStyle = "rgba(236,134,104,0.65)";
+      ctx.setLineDash([4, 4]);
+      ctx.beginPath();
+      ctx.moveTo(xGPT5, oy - gh); ctx.lineTo(xGPT5, oy);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#EC8668";
+      ctx.fillText("GPT-5 (2.1k)", xGPT5 + 6, oy - 14);
+      ctx.fillStyle = "#44D7A8";
+      ctx.fillText(`k=${res.k} voted`, ox + gw - 78, oy - gh + 18);
+
+      // Left-Middle Collapse Sightlines pointing straight to Left Hemisphere Shatter Arcs!
+      const logS = Math.log10(Math.max(10, res.S));
+      WALLS.forEach((w, idx) => {
+        const frac = Math.max(0.18, Math.min(0.62, Math.log10(w.steps) / logS));
+        const wr = maxR * (0.14 + 0.84 * frac);
+        const ang = deg2rad(160 + idx * 14);
+        const ax = cx + Math.cos(ang) * wr;
+        const ay = cy + Math.sin(ang) * wr;
+        ctx.strokeStyle = w.col;
+        ctx.globalAlpha = 0.72;
+        ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.moveTo(ax, ay);
+        ctx.lineTo(px + 330, w.ty);
+        ctx.lineTo(px, w.ty);
+        ctx.stroke();
+        ctx.globalAlpha = 1;
+        ctx.beginPath();
+        ctx.arc(ax, ay, 5, 0, Math.PI * 2);
+        ctx.fillStyle = w.col;
+        ctx.fill();
+        ctx.textAlign = "left";
+        ctx.font = '600 16px "IBM Plex Mono", monospace';
+        ctx.fillStyle = idx === 2 ? "#EC8668" : "#F6ECD4";
+        ctx.fillText(w.label, px, w.ty - 9);
+      });
+
+      // MICRO-PLOT B (Bottom-Left): Logarithmic k = O(ln S) + Dec 2026 80x Cost Proof OR Claude Code LP Savings!
+      const g2x = px, g2y = H - 266, g2w = 396, g2h = 232;
+      ctx.fillStyle = "rgba(8, 12, 36, 0.88)";
+      ctx.strokeStyle = scene === 4 ? "rgba(92, 200, 232, 0.72)" : "rgba(68, 215, 168, 0.55)";
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.roundRect(g2x, g2y, g2w, g2h, 14);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.textAlign = "left";
+      if (scene === 4) {
+        ctx.font = '600 14.5px "IBM Plex Mono", monospace';
+        ctx.fillStyle = "#5CC8E8";
+        ctx.fillText("CLAUDE CODE LP (100-STEP SPRINT)", g2x + 16, g2y + 28);
+        const rows = [
+          { lbl: "All Fable 5.2 (99.0%)",  val: "$13.92", w: 1.00, col: "#EC8668" },
+          { lbl: "All Opus 5.6 (97.4%)",   val: "$7.48",  w: 0.54, col: "#9FA8E8" },
+          { lbl: "All Sonnet 5.6 (90.4%)", val: "$4.56",  w: 0.33, col: "#7B88D8" },
+          { lbl: "LP Router (95.0% SLA!)", val: "$3.94",  w: 0.28, col: "#44D7A8" }
+        ];
+        rows.forEach((rw, idx) => {
+          const ry = g2y + 58 + idx * 36;
+          ctx.textAlign = "left";
+          ctx.font = idx === 3 ? '600 13.5px "IBM Plex Mono", monospace' : '500 13px "IBM Plex Mono", monospace';
+          ctx.fillStyle = idx === 3 ? "#44D7A8" : "#D6DCF8";
+          ctx.fillText(rw.lbl, g2x + 16, ry);
+          ctx.textAlign = "right";
+          ctx.fillStyle = rw.col;
+          ctx.fillText(rw.val, g2x + g2w - 16, ry);
+          ctx.fillStyle = "rgba(159,168,232,0.14)";
+          ctx.beginPath(); ctx.roundRect(g2x + 16, ry + 7, g2w - 32, 8, 4); ctx.fill();
+          ctx.fillStyle = rw.col;
+          ctx.beginPath(); ctx.roundRect(g2x + 16, ry + 7, (g2w - 32) * rw.w, 8, 4); ctx.fill();
+        });
+        ctx.textAlign = "left";
+        ctx.font = '600 13px "IBM Plex Mono", monospace';
+        ctx.fillStyle = "#E8BE54";
+        ctx.fillText("\u221271.7% vs Fable \u00B7 \u221247.3% vs Opus \u00B7 beats Sonnet", g2x + 16, g2y + 216);
+      } else {
+        ctx.font = '600 14.5px "IBM Plex Mono", monospace';
+        ctx.fillStyle = "#44D7A8";
+        ctx.fillText("DEC 2026 COST & VOTE PROOF", g2x + 16, g2y + 28);
+
+        ctx.font = '500 15px "IBM Plex Mono", monospace';
+        ctx.fillStyle = "#9FA8E8";
+        ctx.fillText("1\u00D7 Flagship ($40/M)", g2x + 16, g2y + 62);
+        ctx.textAlign = "right";
+        ctx.fillStyle = "#EC8668";
+        ctx.fillText("100.0% (80\u00D7)", g2x + g2w - 16, g2y + 62);
+        ctx.fillStyle = "#EC8668";
+        ctx.beginPath();
+        ctx.roundRect(g2x + 16, g2y + 72, g2w - 32, 10, 5);
+        ctx.fill();
+
+        ctx.textAlign = "left";
+        ctx.fillStyle = "#F6ECD4";
+        ctx.fillText(`${res.callsStep.toFixed(2)}\u00D7 Voted Core ($0.50/M)`, g2x + 16, g2y + 112);
+        ctx.textAlign = "right";
+        ctx.fillStyle = "#44D7A8";
+        ctx.fillText(`${res.pctFlagship.toFixed(1)}%`, g2x + g2w - 16, g2y + 112);
+        ctx.fillStyle = "rgba(68,215,168,0.16)";
+        ctx.beginPath();
+        ctx.roundRect(g2x + 16, g2y + 122, g2w - 32, 10, 5);
+        ctx.fill();
+        ctx.fillStyle = "#44D7A8";
+        ctx.beginPath();
+        ctx.roundRect(g2x + 16, g2y + 122, Math.min(g2w - 32, Math.max(8, (g2w - 32) * (res.pctFlagship / 100))), 10, 5);
+        ctx.fill();
+
+        ctx.textAlign = "left";
+        ctx.font = '600 16px "IBM Plex Mono", monospace';
+        ctx.fillStyle = "#E8BE54";
+        ctx.fillText(`Study: ${fmtMoney(res.costStudy)} | Core $0.50: ${fmtMoney(res.costCore)}`, g2x + 16, g2y + 166);
+        ctx.font = '500 13.5px "IBM Plex Mono", monospace';
+        ctx.fillStyle = "#9FA8E8";
+        ctx.fillText(`Unchecked H50%: ${fmtInt(res.h50)} steps | k = O(ln S)`, g2x + 16, g2y + 194);
+        ctx.fillStyle = "#5CC8E8";
+        ctx.fillText("Claude Code LP (Act 5): \u221271.7% vs Fable @ 95%", g2x + 16, g2y + 216);
+      }
+
+      // Hemisphere subtle bottom labels well clear of outer Circos arcs
+      ctx.textAlign = "right";
+      ctx.font = '600 14.5px "IBM Plex Mono", monospace';
+      ctx.fillStyle = "rgba(236,134,104,0.88)";
+      ctx.fillText("\u2190 ONE-SHOT COLLAPSE VOID", cx - 22, cy + maxR + 62);
+      ctx.textAlign = "left";
+      ctx.fillStyle = "rgba(68,215,168,0.92)";
+      ctx.fillText("CHECKED CORE SPIRAL (1,048,575) \u2192", cx + 22, cy + maxR + 62);
+
+      // Bottom-Right Core Callout
+      ctx.textAlign = "right";
+      ctx.font = '600 16px "IBM Plex Mono", monospace';
+      ctx.fillStyle = "#E8BE54";
+      ctx.fillText("CENTER '1' = Haiku 5.5 / GPT-6 Luna ($0.50/M \u00B7 1\u00D7)", W - 32, H - 30);
+      ctx.restore();
+    } else {
+      // Compact mobile HUD
+      ctx.save();
+      ctx.textAlign = "left";
+      ctx.font = '600 28px "Noto Serif", Georgia, serif';
+      ctx.fillStyle = "#F6ECD4";
+      ctx.fillText(`${fmtInt(res.S)} steps`, 24, 52);
+      ctx.font = '600 19px "IBM Plex Mono", monospace';
+      ctx.fillStyle = votesEl.checked ? "#44D7A8" : "#EC8668";
+      ctx.fillText(`${res.m.name} \u00B7 k=${res.k} \u00B7 ${fmtPct(res.pFull)} \u00B7 ${fmtMoney(res.costCore)} core`, 24, 84);
+      ctx.restore();
+    }
+
+    // Cinema scrubber progress
+    const total = SCENE_DURS.reduce((a, b) => a + b, 0);
+    let prior = 0;
+    for (let i = 0; i < scene; i++) prior += SCENE_DURS[i];
+    $("cinemaProgress").style.width = `${Math.min(100, ((prior + elapsed) / total) * 100).toFixed(1)}%`;
+  }
+
+  // Polar hit-testing on outer Circos model arcs (hover previews, click locks model!)
+  function hitCircos(ev) {
+    const rect = canvas.getBoundingClientRect();
+    const sx = ((ev.clientX - rect.left) / rect.width) * canvas.width;
+    const sy = ((ev.clientY - rect.top) / rect.height) * canvas.height;
+    const { cx, cy, maxR } = getLayout();
+    const dx = sx - cx, dy = sy - cy;
+    const dist = Math.hypot(dx, dy);
+    const circosR = maxR * 1.115;
+    if (dist < circosR - 36 || dist > circosR + 240) return null;
+    const deg = (Math.atan2(dy, dx) * 180) / Math.PI;
+    for (const cm of CIRCOS_MODELS) {
+      if (deg >= cm.a0 - 2 && deg <= cm.a1 + 2) return cm.id;
+    }
+    return null;
+  }
+
+  canvas.addEventListener("pointermove", (ev) => {
+    const id = hitCircos(ev);
+    if (id !== hoveredModelId) {
+      hoveredModelId = id;
+      canvas.style.cursor = id ? "pointer" : "crosshair";
+      draw();
+    }
+  });
+  canvas.addEventListener("pointerleave", () => {
+    if (hoveredModelId !== null) { hoveredModelId = null; draw(); }
+  });
+  canvas.addEventListener("click", (ev) => {
+    const id = hitCircos(ev);
+    if (id) {
+      modelEl.value = id;
+      recalc(true);
+    }
+  });
+
+  function tick(ts) {
+    if (!lastTs) lastTs = ts;
+    const dt = Math.min(0.06, (ts - lastTs) / 1000);
+    lastTs = ts;
+    if (playing && !offscreen) {
+      clock += dt;
+      if (scene < 4) {
+        elapsed += dt;
+        if (elapsed >= SCENE_DURS[scene]) {
+          scene++;
+          elapsed = 0;
+          if (scene === 3) burstT = 0;
+          updateControlsUI();
+        }
+      } else {
+        elapsed = Math.min(SCENE_DURS[4], elapsed + dt);
+      }
+      if (scene === 3 && burstT < 1) burstT = Math.min(1, burstT + dt / 2.2);
+      draw();
+      rafId = requestAnimationFrame(tick);
+    } else rafId = 0;
+  }
+
+  function startLoop() { if (!rafId && playing && !offscreen) { lastTs = 0; rafId = requestAnimationFrame(tick); } }
+  function stopLoop() { if (rafId) { cancelAnimationFrame(rafId); rafId = 0; } }
+
+  if ("contentVisibility" in document.documentElement.style) {
+    shell.addEventListener("contentvisibilityautostatechange", (e) => {
+      offscreen = Boolean(e.skipped);
+      if (offscreen) stopLoop(); else startLoop();
+    });
+  } else if ("IntersectionObserver" in window) {
+    new IntersectionObserver((es) => {
+      offscreen = !es[0].isIntersecting;
+      if (offscreen) stopLoop(); else startLoop();
+    }, { rootMargin: "160px" }).observe(shell);
+  }
+
+  function recalc(rand) {
+    syncSlider();
+    const res = computeFor(modelEl.value);
+    failFrac = sampleFail(res, rand);
+    if (rand) {
+      scene = 3;
+      elapsed = SCENE_DURS[3] * 0.4;
+      burstT = reducedMotion.matches ? 1 : 0;
+      if (!reducedMotion.matches) playing = true;
+      updateControlsUI();
+      startLoop();
+    }
+    draw();
+  }
+
+  disksEl.addEventListener("input", () => recalc(false));
+  modelEl.addEventListener("change", () => recalc(false));
+  votesEl.addEventListener("change", () => recalc(false));
+  burstBtn.addEventListener("click", () => recalc(true));
+  sceneBtns.forEach((b) => b.addEventListener("click", () => {
+    scene = Number(b.dataset.scene);
+    elapsed = 0;
+    if (scene === 3) burstT = reducedMotion.matches ? 1 : 0;
+    playing = !reducedMotion.matches;
+    updateControlsUI();
+    draw();
+    startLoop();
+  }));
+  playToggle.addEventListener("click", () => {
+    playing = !playing;
+    updateControlsUI();
+    if (playing) startLoop(); else stopLoop();
+  });
+  replayBtn.addEventListener("click", () => {
+    clock = 0; scene = 0; elapsed = 0; playing = true;
+    updateControlsUI(); draw(); startLoop();
+  });
+  window.addEventListener("resize", draw);
+
+  $("copyBtn").addEventListener("click", function () {
+    const btn = this;
+    const text = $("postText").textContent;
+    const done = (ok) => { btn.textContent = ok ? "Copied!" : "Select & Copy"; setTimeout(() => { btn.textContent = "Copy LinkedIn Post"; }, 2400); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => done(true), () => done(false));
+    else done(false);
+  });
+
+  syncSlider();
+  failFrac = sampleFail(computeFor(modelEl.value), false);
+  updateControlsUI();
+  draw();
+  startLoop();
+})();
+</script>
+</body>
+</html>
