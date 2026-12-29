@@ -1,14 +1,17 @@
-# Smallest Model First — 2026 Proof & Concentric Observatory
+# Smallest Model First — Unified Circos Astrolabe & Exact Dec 2026 LP Router
 
-Live interactive observatory: **https://mithridatemelik.github.io/smallest-model-first/**
+- **Live Interactive Circos Astrolabe & In-Browser LP Solver (Complexity / Verifiability / SLA Sliders):**  
+  https://mithridatemelik.github.io/books/smallest-model-first/
+- **14-Second Silent Visual Summary Loop (`3.16 MB`):**  
+  https://mithridatemelik.github.io/books/smallest-model-first/circos-hero-14s-2026.mp4
+- **3-Minute Frame-Synced Human-Narrated Walkthrough (`35.6 MB`):**  
+  https://mithridatemelik.github.io/books/smallest-model-first/circos-astrolabe-walkthrough-2026.mp4
+- **1200×1200 Role-Based LP Savings Matrix Card:**  
+  https://mithridatemelik.github.io/books/smallest-model-first/circos-hero-matrix-1200x1200.png
+- **LinkedIn Discussion Thread:**  
+  https://www.linkedin.com/feed/update/urn:li:activity:7543460918349983744/
 
-A single-screen, circle-inside-circle visual proof uniting:
-1. **Official December 2026 model output-token price geometry** (`$0.50/M` golden core vs. `$40/M` outer frontier ring — an exact **80×** spread).
-2. **Peer-reviewed 2025–2026 long-horizon reliability proofs**:
-   - Meyerson et al. (`arXiv:2511.09030`, MAKER): `1,048,575` sequential steps, `0` errors via `gpt-4.1-mini` + `k=3` voting.
-   - Shojaee et al. (`arXiv:2506.06941`, Apple ML): Monolithic LRM collapse past ~8 disks (~255 moves).
-   - Sinha et al. (`arXiv:2509.09677`, ICLR 2026): Self-conditioning degrades long-horizon execution even with plans given (`432` steps Claude-4 Sonnet; `~2,100` steps GPT-5 Thinking); scaling model size alone does not eliminate self-conditioning.
-   - Pushkin & Abbé (`arXiv:2603.06870`, EPFL & Apple ML, Mar 2026): LEAD exposes the no-recovery bottleneck on rare hard atomic steps and resolves it via conditional short lookahead.
-3. **Reproducible Python proofs**:
-   - `verify_2026_proof.py` — Exact closed-form Gambler's Ruin equations & December 2026 cost tables.
-   - `small_first.py`, `check_against_study.py`, `vote_simulation.py` — Full wrapper simulation & voting checks.
+## Reproducible Python & `scipy` Proofs
+- `claude_code_lp_optimizer.py` — Exact `scipy.optimize.linprog` (HiGHS) router across Dec 2026 API tiers (`$3.94` @ `95.0%` SLA vs `$13.92` All-Fable, `−71.7%`; beats All-Sonnet `$4.56` @ `90.4%`). Matched to `$0.001` by the live client-side JS LP solver.
+- `verify_2026_proof.py` — Independent verification of MAKER (`arXiv:2511.09030`), Apple ML (`arXiv:2506.06941`), ICLR 2026 self-conditioning (`arXiv:2509.09677`), and LEAD (`arXiv:2603.06870`).
+- `small_first.py`, `check_against_study.py`, `vote_simulation.py` — Exact Gambler's Ruin ahead-by-`k` voting proofs.
